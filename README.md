@@ -4,8 +4,6 @@
 
 <a href="https://www.othergame.cn/"><img src="assets/showcase-zh.jpg" width="100%" alt="OtherGame · 用 AI 做游戏，点击进入社区创作广场"></a>
 
-<p align="center"><b>点动图，直接在浏览器里玩</b></p>
-
 <table>
   <tr>
     <td width="33%" align="center">
@@ -21,7 +19,23 @@
       <a href="https://www.othergame.cn/games/game_cdf72d54b13309b01f671413d1ad0a0a"><b>▶ 红色跑酷</b></a>
     </td>
   </tr>
+  <tr>
+    <td width="33%" align="center">
+      <a href="https://www.othergame.cn/games/game_63fee74ea57a0dd143fa6159e81d48a4"><img src="assets/nodulus.gif" width="100%" alt="翻转连杆，四步抵达绿色终点"></a><br>
+      <a href="https://www.othergame.cn/games/game_63fee74ea57a0dd143fa6159e81d48a4"><b>▶ 连杆解密旋转</b></a>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://www.othergame.cn/games/game_782a7b591631a8eccca501f8a347bc00"><img src="assets/night-ace.gif" width="100%" alt="同花连续计分，结算 28,036 分"></a><br>
+      <a href="https://www.othergame.cn/games/game_782a7b591631a8eccca501f8a347bc00"><b>▶ 夜场王牌</b></a>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://www.othergame.cn/games/game_e757a26839a59e68e70663c188fed210"><img src="assets/db12.gif" width="100%" alt="跑车亮起前灯，驶入光轨"></a><br>
+      <a href="https://www.othergame.cn/games/game_e757a26839a59e68e70663c188fed210"><b>▶ DB12 · 光影与疾速</b></a>
+    </td>
+  </tr>
 </table>
+
+<p align="center"><b>点动图，直接在浏览器里玩</b></p>
 
 ## 在 OtherGame 里做一款自己的游戏
 
@@ -88,4 +102,6 @@ OG="/Applications/OtherGame Connect.app/Contents/Resources/connector/othergame"
 
 本仓库提供使用文档和示例提示词。请在测试项目中操作，保存后重开验证。发布需单独确认。请勿公开凭据、本机配置或私有项目数据。模型费用以所用服务的套餐为准。
 
-<sub>实机节选经裁切与转码。《零重力竞速》由 Dawn 创作，《疯狂机器人》由毁灭博士创作，《红色跑酷》由金秀制作。Red Runner · <a href="https://github.com/BayatGames/RedRunner">Bayat Games</a> · <a href="https://bayat.itch.io/platform-game-assets">美术素材</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></sub>
+<sub>展示片段经裁切与转码。《零重力竞速》由 Dawn 创作，《疯狂机器人》由毁灭博士创作，《红色跑酷》由金秀制作。Red Runner · <a href="https://github.com/BayatGames/RedRunner">Bayat Games</a> · <a href="https://bayat.itch.io/platform-game-assets">美术素材</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></sub>
+
+<sub>《连杆解密旋转》由青萍居士创作，原作 <a href="https://github.com/Hyperparticle/nodulus">Nodulus</a>（Dan Kondratyuk）。《夜场王牌》由毁灭博士创作，动图取自制作期计分回放。《DB12 · 光影与疾速》由 Dawn 创作。</sub>

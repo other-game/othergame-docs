@@ -4,8 +4,6 @@
 
 <a href="https://www.othergame.cn/"><img src="assets/showcase-en.jpg" width="100%" alt="OtherGame · Build games with AI. Open the community gallery."></a>
 
-<p align="center"><b>Click a clip to play in your browser</b></p>
-
 <table>
   <tr>
     <td width="33%" align="center">
@@ -21,7 +19,23 @@
       <a href="https://www.othergame.cn/games/game_cdf72d54b13309b01f671413d1ad0a0a"><b>▶ Red Runner</b></a>
     </td>
   </tr>
+  <tr>
+    <td width="33%" align="center">
+      <a href="https://www.othergame.cn/games/game_63fee74ea57a0dd143fa6159e81d48a4"><img src="assets/nodulus.gif" width="100%" alt="Flip the rod to reach the green goal in four moves"></a><br>
+      <a href="https://www.othergame.cn/games/game_63fee74ea57a0dd143fa6159e81d48a4"><b>▶ Nodulus</b></a>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://www.othergame.cn/games/game_782a7b591631a8eccca501f8a347bc00"><img src="assets/night-ace.gif" width="100%" alt="A flush scores 28,036 points in a development replay"></a><br>
+      <a href="https://www.othergame.cn/games/game_782a7b591631a8eccca501f8a347bc00"><b>▶ Night Ace</b></a>
+    </td>
+    <td width="33%" align="center">
+      <a href="https://www.othergame.cn/games/game_e757a26839a59e68e70663c188fed210"><img src="assets/db12.gif" width="100%" alt="The headlights come on as the DB12 accelerates"></a><br>
+      <a href="https://www.othergame.cn/games/game_e757a26839a59e68e70663c188fed210"><b>▶ DB12 · Light & Speed</b></a>
+    </td>
+  </tr>
 </table>
+
+<p align="center"><b>Click a clip to play in your browser</b></p>
 
 ## Build your own game in OtherGame
 
@@ -88,4 +102,6 @@ The glow on the right gave away the best card. We moved the effect to the moment
 
 This repository contains guides and example prompts. Use a test project, save and reopen it to verify your changes, and confirm publishing separately. Keep credentials, local configuration and project data private. Check your AI provider’s pricing before running tasks.
 
-<sub>Clips cropped and re-encoded from gameplay. ZERO-G by Dawn, Crazy Robots by 毁灭博士 and Red Runner by 金秀. Red Runner · <a href="https://github.com/BayatGames/RedRunner">Bayat Games</a> · <a href="https://bayat.itch.io/platform-game-assets">Art assets</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></sub>
+<sub>Clips cropped and re-encoded. ZERO-G by Dawn, Crazy Robots by 毁灭博士 and Red Runner by 金秀. Red Runner · <a href="https://github.com/BayatGames/RedRunner">Bayat Games</a> · <a href="https://bayat.itch.io/platform-game-assets">Art assets</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></sub>
+
+<sub>Nodulus by 青萍居士, based on <a href="https://github.com/Hyperparticle/nodulus">Nodulus</a> by Dan Kondratyuk. Night Ace by 毁灭博士 uses a scoring replay from development. DB12 · Light & Speed by Dawn.</sub>
