@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="README.en.md"><b>English</b></a> &nbsp; · &nbsp; <a href="https://www.othergame.cn/"><b>游戏广场</b></a> &nbsp; · &nbsp; <a href="https://www.othergame.cn/download"><b>下载客户端</b></a> &nbsp; · &nbsp; <a href="https://www.othergame.cn/connect"><b>连接 AI 助手</b></a> &nbsp; · &nbsp; <a href="https://www.othergame.cn/app/engine-docs/api/agent"><b>引擎文档</b></a>
+  <a href="README.en.md"><b>English</b></a> &nbsp; · &nbsp; <a href="https://www.othergame.cn/"><b>游戏广场</b></a> &nbsp; · &nbsp; <a href="https://www.othergame.cn/download"><b>下载客户端</b></a> &nbsp; · &nbsp; <a href="https://www.othergame.cn/connect"><b>连接 AI 助手</b></a>
 </p>
 
 <a href="https://www.othergame.cn/"><img src="assets/showcase-zh.jpg" width="100%" alt="OtherGame · 用 AI 做游戏，点击进入社区创作广场"></a>
@@ -82,7 +82,7 @@ OG="/Applications/OtherGame Connect.app/Contents/Resources/connector/othergame"
 
 </details>
 
-[看开发复盘与 10 秒实机视频 ↗](https://zhuanlan.zhihu.com/p/2116939721708523855)　·　[查看 MCP 工具与 CLI 命令 ↗](https://www.othergame.cn/app/engine-docs/api/agent)
+[看开发复盘与 10 秒实机视频 ↗](https://zhuanlan.zhihu.com/p/2116939721708523855)
 
 ---
 

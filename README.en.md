@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="README.md"><b>简体中文</b></a> &nbsp; · &nbsp; <a href="https://www.othergame.cn/"><b>Games</b></a> &nbsp; · &nbsp; <a href="https://www.othergame.cn/download"><b>Download</b></a> &nbsp; · &nbsp; <a href="https://www.othergame.cn/connect"><b>Connect your AI</b></a> &nbsp; · &nbsp; <a href="https://www.othergame.cn/app/engine-docs/api/agent"><b>Engine docs</b></a>
+  <a href="README.md"><b>简体中文</b></a> &nbsp; · &nbsp; <a href="https://www.othergame.cn/"><b>Games</b></a> &nbsp; · &nbsp; <a href="https://www.othergame.cn/download"><b>Download</b></a> &nbsp; · &nbsp; <a href="https://www.othergame.cn/connect"><b>Connect your AI</b></a>
 </p>
 
 <a href="https://www.othergame.cn/"><img src="assets/showcase-en.jpg" width="100%" alt="OtherGame · Build games with AI. Open the community gallery."></a>
@@ -82,7 +82,7 @@ The glow on the right gave away the best card. We moved the effect to the moment
 
 </details>
 
-[Read the development notes and watch the 10-second clip (Chinese) ↗](https://zhuanlan.zhihu.com/p/2116939721708523855) · [Explore MCP tools and CLI commands ↗](https://www.othergame.cn/app/engine-docs/api/agent)
+[Read the development notes and watch the 10-second clip (Chinese) ↗](https://zhuanlan.zhihu.com/p/2116939721708523855)
 
 ---
 
